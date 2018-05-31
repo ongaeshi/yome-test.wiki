@@ -12,7 +12,7 @@ main
 
 ```ruby
 def main
-  func(5)  # 引数5を渡す
+  puts func(5)  # 引数5の結果を出力
 end
 ```
  
