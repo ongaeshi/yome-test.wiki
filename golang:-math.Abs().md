@@ -20,6 +20,7 @@ func Abs(x float64) float64 {
 ## src/math/unsafe.go
 float値をIEEE754形式の符号なし64bit整数で返す。
 複数個あったがmathパッケージなのでおそらくこれ。
+unsafe.Pointer()は問答無用でvoid*に変換するやつかしら？
 
 ```go
 // Float64bits returns the IEEE 754 binary representation of f.
